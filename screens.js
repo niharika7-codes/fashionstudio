@@ -9,7 +9,7 @@ import {
   STORY_CHALLENGES,
   FAMILY_COORDINATED_PRESETS,
   BATTLE_RIVALS,
-} from '../game/data.js';
+} from './data.js';
 
 export const MENU_ITEMS = [
   {
