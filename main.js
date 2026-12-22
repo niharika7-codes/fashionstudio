@@ -1,5 +1,5 @@
 import './style.css';
-import { AtelierScene } from './scene/AtelierScene.js';
+import { AtelierScene } from './AtelierScene.js';
 import {
   CATEGORIES,
   OUTFITS_BY_CATEGORY,
@@ -16,7 +16,7 @@ import {
   STARTER_JOURNAL_ENTRIES,
   evaluateDesign,
   evaluateFamily,
-} from './game/data.js';
+} from './data.js';
 import {
   renderProfileBar,
   renderMainMenu,
@@ -27,7 +27,7 @@ import {
   renderBattleMode,
   renderJournalMode,
   renderRunwayScreen,
-} from './ui/screens.js';
+} from './screens.js';
 
 const JOURNAL_KEY = 'fashion_studio_journal_v2';
 const PROFILE_KEY = 'fashion_studio_profile_v2';
