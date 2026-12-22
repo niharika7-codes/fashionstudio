@@ -1,8 +1,7 @@
 import * as THREE from 'three';
 import { Reflector } from 'three/addons/objects/Reflector.js';
 import { createFashionSketchTexture } from './textures.js';
-import { createPatternTexture, CATEGORIES, OUTFITS_BY_CATEGORY } from '../game/data.js';
-
+import { createPatternTexture, CATEGORIES, OUTFITS_BY_CATEGORY } from './data.js';
 function tagInteractive(obj, id, label, cameraPreset) {
   obj.traverse((child) => {
     child.userData.interactiveId = id;
